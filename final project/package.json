@@ -1,0 +1,12 @@
+{
+    "devDependencies":  {
+                            "@playwright/test":  "^1.64.1",
+                            "@types/node":  "^26.6.6",
+                            "typescript":  "^7.0.2"
+                        },
+    "scripts":  {
+                    "start:final":  "node ../sorce/app/server.mjs",
+                    "test:final":  "playwright test",
+                    "typecheck":  "tsc --noEmit -p ."
+                }
+}
